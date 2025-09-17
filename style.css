@@ -1,0 +1,102 @@
+/*
+ * Color Palette:
+ * Dark Blue: #2c3e50 (Primary Text/Headers)
+ * Soft Blue: #3498db (Links/Accents)
+ * Light Gray: #ecf0f1 (Background)
+ * Medium Gray: #bdc3c7 (Borders/Dividers)
+ * Dark Gray: #7f8c8d (Footer Text)
+ */
+
+/* === General Styles === */
+body {
+    background-color: #ecf0f1; /* Light gray background */
+    color: #2c3e50; /* Dark blue primary text */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* === Header === */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #34495e; /* Slightly different dark blue for emphasis */
+    border-bottom: 2px solid #bdc3c7;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+/* === Main Content & Notes === */
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #ffffff; /* White background for the main content area */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.note-summary {
+    border: 1px solid #bdc3c7; /* Medium gray border */
+    background-color: #fcfcfc;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.note-summary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+h2 a {
+    color: #3498db; /* Soft blue for links */
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+h2 a:hover {
+    text-decoration: underline;
+    color: #2980b9; /* Slightly darker blue on hover */
+}
+
+.note-summary p {
+    color: #7f8c8d; /* Dark gray for the description text */
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* === Footer === */
+footer {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #bdc3c7;
+    margin-top: 20px;
+}
+
+footer p {
+    color: #7f8c8d;
+    font-size: 0.9em;
+}
+
+/* === Optional: Responsive Design === */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    main {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+}

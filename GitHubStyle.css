@@ -1,0 +1,172 @@
+/*
+ * Color Palette:
+ * Deep Navy: #0a192f (Background)
+ * Teal: #64ffda (Accents, Links, Highlights)
+ * Slate Gray: #8892b0 (Secondary Text, Borders)
+ * Light Gray: #ccd6f6 (Primary Text)
+ * White: #ffffff (Pure White for contrast)
+ * Subtle Dark Gray: #2c3e50 (Alternative for elements)
+ */
+
+/* === General Styles === */
+body {
+    background-color: #0767f8; /* Deep navy background */
+    color: #ccd6f6; /* Light gray primary text */
+    font-family: 'Inter', 'Arial', sans-serif; /* Modern, clean font */
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* === Header === */
+header {
+    text-align: center;
+    color: #66ff00;
+    padding: 30px 0;
+}
+
+h1 {
+    font-size: 3em;
+    color: #ffffff; /* White for main title */
+    border-bottom: 3px solid #64ffda; /* Teal underline */
+    padding-bottom: 15px;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* === Main Content & Notes === */
+main {
+    max-width: 850px; /* Slightly wider content area */
+    margin: 20px auto;
+    background-color: rgba(10, 25, 47, 0.85); /* Slightly transparent dark navy for depth */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Stronger shadow for depth */
+    backdrop-filter: blur(5px); /* Frosted glass effect */
+    -webkit-backdrop-filter: blur(5px); /* For Safari compatibility */
+}
+
+.note {
+    border: 1px solid #2c3e50; /* Subtle dark gray border */
+    background-color: rgba(10, 25, 47, 0.7); /* Slightly darker background for notes */
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.note:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(100, 255, 218, 0.2); /* Teal glow on hover */
+}
+
+h2 {
+    color: #05f3bc; /* Teal for section titles */
+    font-size: 2em;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #8892b0; /* Slate gray divider */
+    padding-bottom: 10px;
+}
+
+/* === Paragraphs and Text === */
+p {
+    color: #153cb1; /* Slate gray for main paragraph text */
+    margin-bottom: 15px;
+}
+
+p strong {
+    color: #ccd6f6; /* Light gray for strong emphasis */
+    font-weight: 600; /* Slightly bolder */
+}
+
+/* Links */
+a {
+    color: #64ffda; /* Teal for links */
+    text-decoration: none;
+    transition: color 0.2s ease-in-out, text-decoration 0.2s ease-in-out;
+}
+
+a:hover {
+    color: #ffffff; /* White on hover */
+    text-decoration: underline;
+}
+
+/* Special List Items */
+.note p:has(strong) { /* Targeting paragraphs with strong tags inside for questions */
+    color: #ccd6f6; /* Light gray for questions */
+    font-size: 1.1em;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+/* Bullet points within paragraphs */
+.note p:has(strong) + p:not(:has(strong)) { /* Paragraphs that immediately follow a question paragraph */
+    margin-left: 20px; /* Indent answers */
+    color: #8892b0; /* Back to slate gray for answers */
+}
+
+.note ul { /* Styling for unordered lists (if any were added) */
+    list-style-type: disc;
+    margin-left: 30px;
+    padding-left: 0;
+}
+
+.note ul li {
+    margin-bottom: 10px;
+    color: #8892b0;
+}
+
+.note ul li::before {
+    content: "✅"; /* Using a checkmark emoji for emphasis */
+    color: #64ffda; /* Teal color for the checkmark */
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+
+/* === Footer === */
+footer {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid #2c3e50; /* Dark gray divider */
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    color: #8892b0;
+    font-size: 0.9em;
+}
+
+/* === Responsive Design === */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5em;
+    }
+    h2 {
+        font-size: 1.7em;
+    }
+    main {
+        padding: 20px;
+    }
+    .note {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+    h2 {
+        font-size: 1.5em;
+    }
+    main {
+        margin: 15px auto;
+    }
+}
